@@ -1,6 +1,6 @@
-// versione 20261022-143849
+// versione 20261217-195000
 const PREFIX = 'lievitati-';
-const CACHE = PREFIX + '20261022-143849';
+const CACHE = PREFIX + '20261217-195000';
 const FONTS = PREFIX + 'fonts';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png'];
 self.addEventListener('install', e => {
